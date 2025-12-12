@@ -18,7 +18,7 @@ components:
     ApiKeyAuth:
       type: apiKey
       in: header
-      name: X-api-key
+      name: x-api-key
       description: API key for authentication
     AnthropicVersion:
       type: apiKey
